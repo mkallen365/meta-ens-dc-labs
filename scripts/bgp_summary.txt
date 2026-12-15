@@ -1,0 +1,24 @@
+
+IPv4 Unicast Summary:
+BGP router identifier 10.10.10.1, local AS number 65101 VRF default vrf-id 0
+BGP table version 396
+RIB entries 11, using 1408 bytes of memory
+Peers 2, using 33 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.0.1.2        4      65000      4517      4618      396    0    0 00:27:30            3        6 N/A
+10.0.2.2        4      65000      4503      4603      396    0    0 00:27:30            3        6 N/A
+
+Total number of neighbors 2
+
+IPv6 Unicast Summary:
+BGP router identifier 10.10.10.1, local AS number 65101 VRF default vrf-id 0
+BGP table version 164
+RIB entries 11, using 1408 bytes of memory
+Peers 2, using 33 KiB of memory
+
+Neighbor           V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+2001:db8:1000:1::2 4      65000      1752      1775      164    0    0 00:27:30            3        6 N/A
+2001:db8:1000:2::2 4      65000      1751      1778      164    0    0 00:27:30            3        6 N/A
+
+Total number of neighbors 2
